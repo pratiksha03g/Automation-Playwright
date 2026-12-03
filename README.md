@@ -2,6 +2,23 @@
 
 JavaScript Playwright examples and page-object tests for browser automation.
 
+## TypeScript framework
+
+The separate TypeScript framework lives in
+[`typescript-framework/`](./typescript-framework/README.md); it is kept
+alongside this existing JavaScript project.
+
+Install its dependencies and Chromium, then run its tests from that directory:
+
+```bash
+cd typescript-framework
+npm install
+npx playwright install chromium
+npx playwright test
+```
+
+Its custom HTML reports are written to `typescript-framework/tta-report/`.
+
 ## Requirements
 
 - Node.js 20.9 or newer
